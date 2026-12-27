@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795418885814,
+  "lastUpdate": 1798363418440,
   "repoUrl": "https://github.com/flipslidersand-labs/fluxion",
   "entries": {
     "Benchmark": [
@@ -1259,6 +1259,96 @@ window.BENCHMARK_DATA = {
             "name": "workflow_run/parallel/5",
             "value": 17174416,
             "range": "± 268329",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "205122478+flipslidersand@users.noreply.github.com",
+            "name": "flipslidersand",
+            "username": "flipslidersand"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "850670dd015b9d7edf3bbc7d90214bb1c2e508c7",
+          "message": "docs: リポの分析と週ごとの数字を置く (#24)\n\nCo-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-27T18:09:55+09:00",
+          "tree_id": "23c1d6460dd74c687f58ce8166928ae5725c38f1",
+          "url": "https://github.com/flipslidersand-labs/fluxion/commit/850670dd015b9d7edf3bbc7d90214bb1c2e508c7"
+        },
+        "date": 1798363418099,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cache/load_hit",
+            "value": 2121383,
+            "range": "± 24826",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cache/store_cold",
+            "value": 57077299,
+            "range": "± 1147686",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/50",
+            "value": 30593,
+            "range": "± 179",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/200",
+            "value": 129489,
+            "range": "± 546",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "run_component/hello_warm_cache",
+            "value": 2203408,
+            "range": "± 15629",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/1",
+            "value": 5735963,
+            "range": "± 115871",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/1",
+            "value": 5529370,
+            "range": "± 63175",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/3",
+            "value": 14266450,
+            "range": "± 128182",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/3",
+            "value": 9263631,
+            "range": "± 108504",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/5",
+            "value": 22856124,
+            "range": "± 295184",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/5",
+            "value": 14417953,
+            "range": "± 235988",
             "unit": "ns/iter"
           }
         ]
