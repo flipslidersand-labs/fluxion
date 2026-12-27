@@ -533,6 +533,11 @@ jobs:
 Changes are recorded in [CHANGELOG.md](CHANGELOG.md): add an entry under `[Unreleased]` in the same PR,
 and rename it to the version when tagging a release.
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## License
 
 MIT
