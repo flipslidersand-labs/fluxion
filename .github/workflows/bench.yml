@@ -23,7 +23,7 @@ env:
 jobs:
   bench:
     name: Criterion benchmarks
-    runs-on: ${{ vars.GATE_RUNNER || 'ubuntu-latest' }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER || 'ubuntu-latest' }}
     # #770: リポジトリの default_workflow_permissions が read のため、
     # Store benchmark results (gh-pages への push) には contents: write、
     # Comment benchmark results on PR (PR へのコメント投稿) には
