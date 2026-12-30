@@ -1,0 +1,3 @@
+# betterleaks が作り物の値として無視する値の fingerprint(SHA-256)。開発用・テスト用の固定値だけを書く。
+# private-key crates/fluxion-worker/src/lib.rs
+73d84c1c6af260850d5fdd495c4eeb2bef37f236762534c70d63a5a91abf35f8
