@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798702095296,
+  "lastUpdate": 1798702379738,
   "repoUrl": "https://github.com/flipslidersand-labs/fluxion",
   "entries": {
     "Benchmark": [
@@ -1529,6 +1529,96 @@ window.BENCHMARK_DATA = {
             "name": "workflow_run/parallel/5",
             "value": 8630055,
             "range": "± 80139",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "205122478+flipslidersand@users.noreply.github.com",
+            "name": "flipslidersand",
+            "username": "flipslidersand"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5b9c14720bd6dd79999909572e241deffe49ca19",
+          "message": "ci: runs-on を変更の出どころで振り分ける(外部 fork の PR だけ GitHub-hosted) (#25)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-31T16:28:33+09:00",
+          "tree_id": "c5cbcb3b96748c79ba30bda4e9d10cd468718ad6",
+          "url": "https://github.com/flipslidersand-labs/fluxion/commit/5b9c14720bd6dd79999909572e241deffe49ca19"
+        },
+        "date": 1798702379091,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cache/load_hit",
+            "value": 1534081,
+            "range": "± 11782",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cache/store_cold",
+            "value": 41326719,
+            "range": "± 678007",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/50",
+            "value": 23184,
+            "range": "± 176",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/200",
+            "value": 98513,
+            "range": "± 565",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "run_component/hello_warm_cache",
+            "value": 1631688,
+            "range": "± 4883",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/1",
+            "value": 3595794,
+            "range": "± 51765",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/1",
+            "value": 3524648,
+            "range": "± 84907",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/3",
+            "value": 8962969,
+            "range": "± 67221",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/3",
+            "value": 5860870,
+            "range": "± 62898",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/5",
+            "value": 15153590,
+            "range": "± 134516",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/5",
+            "value": 9070907,
+            "range": "± 216361",
             "unit": "ns/iter"
           }
         ]
