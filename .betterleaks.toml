@@ -1,0 +1,3 @@
+# betterleaks の設定(repo-compass ADR-053)。既定の規則を引き継ぐ。作り物の値は .betterleaksignore に fingerprint で書く。
+[extend]
+useDefault = true
