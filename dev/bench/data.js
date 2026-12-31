@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798363418440,
+  "lastUpdate": 1798696794779,
   "repoUrl": "https://github.com/flipslidersand-labs/fluxion",
   "entries": {
     "Benchmark": [
@@ -1349,6 +1349,96 @@ window.BENCHMARK_DATA = {
             "name": "workflow_run/parallel/5",
             "value": 14417953,
             "range": "± 235988",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "205122478+flipslidersand@users.noreply.github.com",
+            "name": "flipslidersand",
+            "username": "flipslidersand"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "85fba9f949c5b22082c6d8184f25657ea460e7ec",
+          "message": "ci: qa-workflows の reusable を @main で参照する (#26)\n\n* ci: qa-workflows の reusable を @main で参照する\n\nSHA 固定をやめ、reusable の修正が届くようにする。秘密の検出の中身は betterleaks になる(qa-workflows#334)。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* ci(e2e): componentize-py を 0.25.1 に固定する\n\n版を指定していなかったため 0.26.0 が入り、e2e の python_hello_build が\n\"no implementation registered for fluxion:task/processor@0.1.0\" で落ちた。\n11 月に通った run は 0.25.1 だった。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-31T14:55:42+09:00",
+          "tree_id": "fe4bbc37ed2df57b1241249e32c0c5696958327d",
+          "url": "https://github.com/flipslidersand-labs/fluxion/commit/85fba9f949c5b22082c6d8184f25657ea460e7ec"
+        },
+        "date": 1798696794385,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cache/load_hit",
+            "value": 1586247,
+            "range": "± 11708",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cache/store_cold",
+            "value": 45683929,
+            "range": "± 9267362",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/50",
+            "value": 23462,
+            "range": "± 106",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/200",
+            "value": 97923,
+            "range": "± 1319",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "run_component/hello_warm_cache",
+            "value": 1687442,
+            "range": "± 19163",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/1",
+            "value": 9085856,
+            "range": "± 2201776",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/1",
+            "value": 12931357,
+            "range": "± 3956083",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/3",
+            "value": 31651174,
+            "range": "± 8347787",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/3",
+            "value": 27281399,
+            "range": "± 8559692",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/5",
+            "value": 39952707,
+            "range": "± 14002666",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/5",
+            "value": 22533093,
+            "range": "± 5450340",
             "unit": "ns/iter"
           }
         ]
