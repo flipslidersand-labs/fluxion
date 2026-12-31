@@ -13,4 +13,4 @@ jobs:
   gitleaks:
     permissions:
       contents: read
-    uses: flipslidersand-labs/qa-workflows/.github/workflows/gitleaks.yml@6025fa784fa2e148e367836616938b94cee652fb
+    uses: flipslidersand-labs/qa-workflows/.github/workflows/gitleaks.yml@main

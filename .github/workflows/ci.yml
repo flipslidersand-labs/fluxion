@@ -129,7 +129,7 @@ jobs:
         # and avoids PEP 668 "externally-managed-environment" errors.
         run: |
           python3 -m venv "$RUNNER_TEMP/componentize-venv"
-          "$RUNNER_TEMP/componentize-venv/bin/pip" install componentize-py
+          "$RUNNER_TEMP/componentize-venv/bin/pip" install "componentize-py==0.25.1"  # 0.26.0 で e2e が "no implementation registered" で落ちる。上げるときは e2e を見る
           echo "$RUNNER_TEMP/componentize-venv/bin" >> "$GITHUB_PATH"
       - name: Build Wasm components
         run: |
