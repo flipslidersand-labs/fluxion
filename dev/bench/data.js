@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798696794779,
+  "lastUpdate": 1798702095296,
   "repoUrl": "https://github.com/flipslidersand-labs/fluxion",
   "entries": {
     "Benchmark": [
@@ -1439,6 +1439,96 @@ window.BENCHMARK_DATA = {
             "name": "workflow_run/parallel/5",
             "value": 22533093,
             "range": "± 5450340",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "205122478+flipslidersand@users.noreply.github.com",
+            "name": "flipslidersand",
+            "username": "flipslidersand"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1cce42b76539540d26897938dbc391ae96b03f84",
+          "message": "fix(deps): wasmtime 48.0.12 と serde_json 1.0.158 に上げて cargo-deny を直す (#27)\n\n* fix(deps): wasmtime 48.0.12 と serde_json 1.0.158 に上げて cargo-deny の advisories を解消する\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>\n\n* fix(deps): yank された pin-project-lite 0.2.17 を差し替える\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Sonnet 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-31T16:21:57+09:00",
+          "tree_id": "6d8caaa4fca3fa91d4638aa87fb1e88cf0906927",
+          "url": "https://github.com/flipslidersand-labs/fluxion/commit/1cce42b76539540d26897938dbc391ae96b03f84"
+        },
+        "date": 1798702094657,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cache/load_hit",
+            "value": 1537832,
+            "range": "± 3810",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cache/store_cold",
+            "value": 40741093,
+            "range": "± 714130",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/50",
+            "value": 23143,
+            "range": "± 263",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "dag_build/200",
+            "value": 98472,
+            "range": "± 431",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "run_component/hello_warm_cache",
+            "value": 1635028,
+            "range": "± 3844",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/1",
+            "value": 3447107,
+            "range": "± 47135",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/1",
+            "value": 3410284,
+            "range": "± 45823",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/3",
+            "value": 9139433,
+            "range": "± 322447",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/3",
+            "value": 5714778,
+            "range": "± 11582",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/sequential/5",
+            "value": 14307005,
+            "range": "± 39740",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "workflow_run/parallel/5",
+            "value": 8630055,
+            "range": "± 80139",
             "unit": "ns/iter"
           }
         ]
