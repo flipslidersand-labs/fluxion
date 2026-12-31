@@ -26,7 +26,7 @@ env:
 jobs:
   build-test:
     if: github.event.pull_request.draft == false && github.actor != 'github-actions[bot]'
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -57,7 +57,7 @@ jobs:
 
   clippy:
     if: github.event.pull_request.draft == false && github.actor != 'github-actions[bot]'
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -84,7 +84,7 @@ jobs:
 
   e2e:
     if: github.event.pull_request.draft == false && github.actor != 'github-actions[bot]'
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     timeout-minutes: 30
     env:
       RUST_LOG: fluxion_host=debug,fluxion_core=debug
@@ -154,7 +154,7 @@ jobs:
 
   fmt:
     if: github.event.pull_request.draft == false && github.actor != 'github-actions[bot]'
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4

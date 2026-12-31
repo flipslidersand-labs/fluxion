@@ -22,7 +22,7 @@ permissions:
 
 jobs:
   cargo-deny:
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     timeout-minutes: 15
     # Report-only for now: known advisories (serde_yaml / rustls-pemfile / wasmtime)
     # are being resolved in separate issues. Remove this line once they are fixed

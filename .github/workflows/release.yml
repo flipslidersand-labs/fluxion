@@ -127,7 +127,7 @@ jobs:
     # タグ push のときだけ。draft で作るので公開(Publish)は人が行う。
     if: github.ref_type == 'tag'
     needs: build
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     permissions:
       contents: write
     steps:
